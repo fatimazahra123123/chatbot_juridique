@@ -68,17 +68,4 @@ L'article attendu (Art. 75 de la loi sur la sécurité sociale) est en **rang 3*
    - supprimer ou fusionner les 11 textes dupliqués (30 chunks) ;
    - normaliser `article_number` (valeurs en lettres arabes comme « الأولى », ou « 16 المكرر ثلاث مرات »).
 
-## 7. Limites de ce test
 
-- Seulement **13 questions** : les pourcentages bougent de 8 points à chaque question.
-- Les questions ont été rédigées à partir du texte des articles : les scores sont probablement **optimistes** par rapport à de vraies questions d'utilisateurs, plus vagues ou en dialecte.
-- Une seule source jugée correcte par question (sauf Q10, Q11) : pour Q13, les Art. 198 et 202 du Code du travail sont en partie pertinents, donc le résultat « rang 3 » est plus sévère que la réalité.
-- Une seule question hors corpus, donc le seuil de score est provisoire.
-- Aucune question en français, ni en dialecte, ni avec des fautes.
-- Le contenu des réponses n'est pas évalué : seul le retrieval l'est (la génération par un LLM est une phase suivante).
-
-## 8. Prochaines étapes
-
-1. Ajouter 10 à 15 questions (langage courant, questions vagues, questions hors corpus) pour arriver à 25-30.
-2. Mesurer l'effet du filtre par loi et du reranker sur Q03 et Q13.
-3. Revoir les erreurs en réunion avec les Groupes 1 et 2 (problèmes de métadonnées et de doublons).
