@@ -1,4 +1,21 @@
+"""
+Module de retrieval pour le chatbot RAG juridique (Groupe 3 / Personne 6).
 
+Fonctionnement :
+    question -> prétraitement -> embedding (MÊME modèle que le Groupe 2)
+             -> recherche top-K dans la base vectorielle
+             -> chunks + métadonnées + score + référence de source
+
+Utilisation :
+    from retriever import Retriever, RetrievalConfig
+    r = Retriever(RetrievalConfig(db_path="./chroma_db", collection="lois"))
+    for hit in r.retrieve("Quel est le délai de préavis ?", k=5):
+        print(hit.rank, hit.score, hit.source_ref)
+
+Backends supportés : ChromaDB (par défaut) et FAISS.
+Adapter uniquement la classe RetrievalConfig et, si besoin, les noms de champs
+de métadonnées (voir METADATA_KEYS) selon ce que livrent les Groupes 1 et 2.
+"""
 from __future__ import annotations
 
 import json
