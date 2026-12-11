@@ -1,4 +1,4 @@
-# Groupe 3 – Retrieval et tests (Personne 6)
+
 
 ## Fichiers
 - `retriever.py` : module réutilisable (`Retriever.retrieve(question, k, filters)`), backends ChromaDB et FAISS.
