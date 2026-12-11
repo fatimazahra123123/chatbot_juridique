@@ -1,0 +1,31 @@
+{
+  "model_name": "BAAI/bge-m3",
+  "embedding_dimension": 1024,
+  "dtype": "float32",
+  "normalized_l2": true,
+  "recommended_metric": "cosine (ou inner_product / IndexFlatIP car vecteurs normalisés)",
+  "total_chunks": 1428,
+  "counts_by_file": {
+    "member_1_structured.chunks.jsonl": 295,
+    "member_2_clean.chunks.jsonl": 284,
+    "member_3.chunks.jsonl": 369,
+    "member_4_sample.jsonl": 280,
+    "member_5.chunks.jsonl": 151,
+    "membre_6.chunks.jsonl": 49
+  },
+  "device_used": "cpu",
+  "generation_seconds": 1347.79,
+  "created_at_utc": "2026-12-07T17:35:26.227461+00:00",
+  "verification": {
+    "shape": [
+      1428,
+      1024
+    ],
+    "min_l2_norm": 0.9999998211860657,
+    "max_l2_norm": 1.0000001192092896
+  },
+  "files": {
+    "embeddings": "bge_m3_embeddings.npy",
+    "metadata": "chunks_metadata.jsonl"
+  }
+}
