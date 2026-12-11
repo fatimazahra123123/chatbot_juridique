@@ -1,17 +1,4 @@
-"""
-Évaluation du retrieval : compare plusieurs valeurs de K sur un jeu de questions.
 
-    python evaluate.py --test-set test_set.json --ks 1 3 5 10 --out report
-
-Métriques (par K) :
-    Hit@K   : % de questions dont AU MOINS une source attendue est dans le top-K
-    Recall@K: part moyenne des sources attendues retrouvées dans le top-K
-    MRR     : 1 / rang de la première bonne source (moyenne)
-    Precision@K : part moyenne de chunks pertinents parmi les K retournés
-
-Une source attendue = {"source_file": ..., "article_number": ...} (article optionnel).
-Un chunk est pertinent si ses métadonnées correspondent à l'une des sources attendues.
-"""
 from __future__ import annotations
 
 import argparse
