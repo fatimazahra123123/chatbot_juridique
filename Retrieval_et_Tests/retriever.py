@@ -1,5 +1,5 @@
 """
-Module de retrieval pour le chatbot RAG juridique (Groupe 3 / Personne 6).
+Module de retrieval pour le chatbot RAG juridique 
 
 Fonctionnement :
     question -> prétraitement -> embedding (MÊME modèle que le Groupe 2)
