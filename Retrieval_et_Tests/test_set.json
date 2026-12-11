@@ -1,36 +1,328 @@
 [
-  {"id": "Q01", "category": "article précis", "question": "ما هو مبلغ التعويض عن الفصل عن كل سنة من الأقدمية؟",
-   "expected_sources": [{"source_file": "member_3_cleaned_,.txt", "article_number": "53"}]},
-  {"id": "Q02", "category": "article précis", "question": "ما هي مدة الشغل العادية في الأسبوع في النشاطات غير الفلاحية؟",
-   "expected_sources": [{"source_file": "member_3_cleaned_,.txt", "article_number": "184"}]},
-  {"id": "Q03", "category": "article précis", "question": "كم عدد مندوبي الأجراء حسب عدد الأجراء في المقاولة؟",
-   "expected_sources": [{"source_file": "member_4.cleaned.txt", "article_number": "433"}]},
-  {"id": "Q04", "category": "article précis", "question": "كم مرة في الشهر يجب أداء الأجر للعمال؟",
-   "expected_sources": [{"source_file": "member_4.cleaned.txt", "article_number": "363"}]},
-  {"id": "Q05", "category": "article précis", "question": "ما هي مدة عطلة تربية المولود بعد إجازة الأمومة؟",
-   "expected_sources": [{"source_file": "member_3_cleaned_,.txt", "article_number": "156"}]},
-  {"id": "Q06", "category": "langage courant", "question": "هل يمكن تشغيل القاصرين دون 18 سنة في أعمال خطيرة؟",
-   "expected_sources": [{"source_file": "member_3_cleaned_,.txt", "article_number": "181"}]},
-  {"id": "Q07", "category": "langage courant", "question": "هل يدفع لي الأجر إذا تغيبت عن العمل بسبب المرض؟",
-   "expected_sources": [{"source_file": "member_3_cleaned_,.txt", "article_number": "273"}]},
-  {"id": "Q08", "category": "langage courant", "question": "ماذا يحدث للمشغل الذي يعوض المضربين بأجراء آخرين؟",
-   "expected_sources": [{"source_file": "membre_6.txt", "article_number": "37"}]},
-  {"id": "Q09", "category": "article précis", "question": "ما المقصود بعرقلة حرية العمل أثناء الإضراب؟",
-   "expected_sources": [{"source_file": "membre_6.txt", "article_number": "13"}]},
-  {"id": "Q10", "category": "plusieurs articles", "question": "كيف يحتسب التعويض عن الفصل وما هو الأجر المعتمد في تقديره؟",
-   "expected_sources": [
-     {"source_file": "member_3_cleaned_,.txt", "article_number": "53"},
-     {"source_file": "member_3_cleaned_,.txt", "article_number": "55"},
-     {"source_file": "member_3_cleaned_,.txt", "article_number": "57"}]},
-  {"id": "Q11", "category": "plusieurs articles", "question": "في أي حالات يمكن إبرام عقد الشغل محدد المدة؟",
-   "expected_sources": [
-     {"source_file": "member_3_cleaned_,.txt", "article_number": "16"},
-     {"source_file": "member_3_cleaned_,.txt", "article_number": "17"}]},
-  {"id": "Q12", "category": "article précis", "question": "ما هي التزامات المشغل الذي يعتزم فصل الأجراء لأسباب اقتصادية تجاه مندوبي الأجراء؟",
-   "expected_sources": [{"source_file": "member_3_cleaned_,.txt", "article_number": "66"}]},
-  {"id": "Q13", "category": "article précis", "question": "كيف يحتسب التعويض عن الساعات الإضافية في نظام الضمان الاجتماعي؟",
-   "expected_sources": [{"source_file": "member_1_structured.txt", "article_number": "75"}]},
-  {"id": "Q14", "category": "hors corpus (test de robustesse)", "question": "ما هي عقوبة السرقة في القانون الجنائي؟",
-   "expected_sources": [],
-   "notes": "Aucune source attendue : vérifier que les scores sont bas et noter le seuil min_score recommandé."}
+ {
+  "id": "Q01",
+  "category": "article précis",
+  "question": "ما هو مبلغ التعويض عن الفصل عن كل سنة من الأقدمية؟",
+  "expected_sources": [
+   {
+    "source_file": "member_3_cleaned_,.txt",
+    "article_number": "53"
+   }
+  ]
+ },
+ {
+  "id": "Q02",
+  "category": "article précis",
+  "question": "ما هي مدة الشغل العادية في الأسبوع في النشاطات غير الفلاحية؟",
+  "expected_sources": [
+   {
+    "source_file": "member_3_cleaned_,.txt",
+    "article_number": "184"
+   }
+  ]
+ },
+ {
+  "id": "Q03",
+  "category": "article précis",
+  "question": "كم عدد مندوبي الأجراء حسب عدد الأجراء في المقاولة؟",
+  "expected_sources": [
+   {
+    "source_file": "member_4.cleaned.txt",
+    "article_number": "433"
+   }
+  ]
+ },
+ {
+  "id": "Q04",
+  "category": "article précis",
+  "question": "كم مرة في الشهر يجب أداء الأجر للعمال؟",
+  "expected_sources": [
+   {
+    "source_file": "member_4.cleaned.txt",
+    "article_number": "363"
+   }
+  ]
+ },
+ {
+  "id": "Q05",
+  "category": "article précis",
+  "question": "ما هي مدة عطلة تربية المولود بعد إجازة الأمومة؟",
+  "expected_sources": [
+   {
+    "source_file": "member_3_cleaned_,.txt",
+    "article_number": "156"
+   }
+  ]
+ },
+ {
+  "id": "Q06",
+  "category": "langage courant",
+  "question": "هل يمكن تشغيل القاصرين دون 18 سنة في أعمال خطيرة؟",
+  "expected_sources": [
+   {
+    "source_file": "member_3_cleaned_,.txt",
+    "article_number": "181"
+   }
+  ]
+ },
+ {
+  "id": "Q07",
+  "category": "langage courant",
+  "question": "هل يدفع لي الأجر إذا تغيبت عن العمل بسبب المرض؟",
+  "expected_sources": [
+   {
+    "source_file": "member_3_cleaned_,.txt",
+    "article_number": "273"
+   }
+  ]
+ },
+ {
+  "id": "Q08",
+  "category": "langage courant",
+  "question": "ماذا يحدث للمشغل الذي يعوض المضربين بأجراء آخرين؟",
+  "expected_sources": [
+   {
+    "source_file": "membre_6.txt",
+    "article_number": "37"
+   }
+  ]
+ },
+ {
+  "id": "Q09",
+  "category": "article précis",
+  "question": "ما المقصود بعرقلة حرية العمل أثناء الإضراب؟",
+  "expected_sources": [
+   {
+    "source_file": "membre_6.txt",
+    "article_number": "13"
+   }
+  ]
+ },
+ {
+  "id": "Q10",
+  "category": "plusieurs articles",
+  "question": "كيف يحتسب التعويض عن الفصل وما هو الأجر المعتمد في تقديره؟",
+  "expected_sources": [
+   {
+    "source_file": "member_3_cleaned_,.txt",
+    "article_number": "53"
+   },
+   {
+    "source_file": "member_3_cleaned_,.txt",
+    "article_number": "55"
+   },
+   {
+    "source_file": "member_3_cleaned_,.txt",
+    "article_number": "57"
+   }
+  ]
+ },
+ {
+  "id": "Q11",
+  "category": "plusieurs articles",
+  "question": "في أي حالات يمكن إبرام عقد الشغل محدد المدة؟",
+  "expected_sources": [
+   {
+    "source_file": "member_3_cleaned_,.txt",
+    "article_number": "16"
+   },
+   {
+    "source_file": "member_3_cleaned_,.txt",
+    "article_number": "17"
+   }
+  ]
+ },
+ {
+  "id": "Q12",
+  "category": "article précis",
+  "question": "ما هي التزامات المشغل الذي يعتزم فصل الأجراء لأسباب اقتصادية تجاه مندوبي الأجراء؟",
+  "expected_sources": [
+   {
+    "source_file": "member_3_cleaned_,.txt",
+    "article_number": "66"
+   }
+  ]
+ },
+ {
+  "id": "Q13",
+  "category": "article précis",
+  "question": "كيف يحتسب التعويض عن الساعات الإضافية في نظام الضمان الاجتماعي؟",
+  "expected_sources": [
+   {
+    "source_file": "member_1_structured.txt",
+    "article_number": "75",
+    "text_contains": "المادة 202"
+   }
+  ]
+ },
+ {
+  "id": "Q15",
+  "category": "article précis",
+  "question": "ما هي الأخطاء الجسيمة التي يمكن أن تؤدي إلى فصل الأجير؟",
+  "expected_sources": [
+   {
+    "source_file": "member_3_cleaned_,.txt",
+    "article_number": "39"
+   }
+  ]
+ },
+ {
+  "id": "Q16",
+  "category": "langage courant",
+  "question": "هل يمكن للمشغل أن يفصلني لأنني منخرط في نقابة؟",
+  "expected_sources": [
+   {
+    "source_file": "member_3_cleaned_,.txt",
+    "article_number": "36"
+   }
+  ]
+ },
+ {
+  "id": "Q17",
+  "category": "langage courant",
+  "question": "متى يعتبر الأجير مستقيلا إذا غاب بسبب المرض لمدة طويلة؟",
+  "expected_sources": [
+   {
+    "source_file": "member_3_cleaned_,.txt",
+    "article_number": "272"
+   }
+  ]
+ },
+ {
+  "id": "Q18",
+  "category": "article précis",
+  "question": "كم ساعة راحة يجب أن تتاح للنساء بين يومين من الشغل الليلي؟",
+  "expected_sources": [
+   {
+    "source_file": "member_3_cleaned_,.txt",
+    "article_number": "174"
+   }
+  ]
+ },
+ {
+  "id": "Q19",
+  "category": "article précis",
+  "question": "ما هي مدة تقادم الحقوق الناتجة عن عقد الشغل؟",
+  "expected_sources": [
+   {
+    "source_file": "member_4.cleaned.txt",
+    "article_number": "395"
+   }
+  ]
+ },
+ {
+  "id": "Q20",
+  "category": "langage courant",
+  "question": "هل أحتاج إلى عدد معين من الأجراء لتأسيس نقابة مهنية؟",
+  "expected_sources": [
+   {
+    "source_file": "member_4.cleaned.txt",
+    "article_number": "398"
+   }
+  ]
+ },
+ {
+  "id": "Q21",
+  "category": "article précis",
+  "question": "ما المقصود بمقاولة التشغيل المؤقت؟",
+  "expected_sources": [
+   {
+    "source_file": "member_4.cleaned.txt",
+    "article_number": "495"
+   }
+  ]
+ },
+ {
+  "id": "Q22",
+  "category": "langage courant",
+  "question": "هل يحق للمشغل إغلاق المقاولة بسبب إضراب الأجراء؟",
+  "expected_sources": [
+   {
+    "source_file": "membre_6.txt",
+    "article_number": "25"
+   }
+  ]
+ },
+ {
+  "id": "Q23",
+  "category": "autre loi (travail domestique)",
+  "question": "كم يوما من العطلة السنوية المؤدى عنها تستفيد منها العاملة المنزلية؟",
+  "expected_sources": [
+   {
+    "source_file": "member_2_clean.txt",
+    "article_number": "16",
+    "text_contains": "عطلة سنوية مدفوعة الأجر"
+   }
+  ],
+  "notes": "Piège : le Code du travail contient aussi des articles sur le congé annuel."
+ },
+ {
+  "id": "Q24",
+  "category": "autre loi (travail domestique)",
+  "question": "ما هي مدة الراحة الأسبوعية للعاملة المنزلية؟",
+  "expected_sources": [
+   {
+    "source_file": "member_2_clean.txt",
+    "article_number": "14",
+    "text_contains": "راحة أسبوعية لا تقل عن 24 ساعة"
+   }
+  ]
+ },
+ {
+  "id": "Q25",
+  "category": "sécurité sociale",
+  "question": "ما هي شروط الحصول على راتب الشيخوخة؟",
+  "expected_sources": [
+   {
+    "source_file": "member_1_structured.txt",
+    "article_number": "53",
+    "text_contains": "ألف وثلاثمائة وعشرين"
+   }
+  ]
+ },
+ {
+  "id": "Q26",
+  "category": "sécurité sociale",
+  "question": "ما هو تعريف حادثة الشغل؟",
+  "expected_sources": [
+   {
+    "source_file": "member_1_structured.txt",
+    "article_number": "3",
+    "text_contains": "تعتبر حادثة شغل"
+   }
+  ]
+ },
+ {
+  "id": "Q27",
+  "category": "question en français",
+  "question": "Quelle est la durée légale du travail par semaine dans les activités non agricoles ?",
+  "expected_sources": [
+   {
+    "source_file": "member_3_cleaned_,.txt",
+    "article_number": "184"
+   }
+  ],
+  "notes": "Question en français sur un corpus arabe : teste le multilingue de BGE-M3."
+ },
+ {
+  "id": "Q14",
+  "category": "hors corpus (test de robustesse)",
+  "question": "ما هي عقوبة السرقة في القانون الجنائي؟",
+  "expected_sources": [],
+  "notes": "Aucune source attendue : vérifier que les scores sont bas et noter le seuil min_score recommandé."
+ },
+ {
+  "id": "Q28",
+  "category": "hors corpus (test de robustesse)",
+  "question": "ما هي شروط الحصول على رخصة السياقة؟",
+  "expected_sources": [],
+  "notes": "Aucune source attendue : sert à fixer le seuil min_score."
+ },
+ {
+  "id": "Q29",
+  "category": "hors corpus (test de robustesse)",
+  "question": "كيف يمكن تسجيل شركة تجارية في السجل التجاري؟",
+  "expected_sources": [],
+  "notes": "Aucune source attendue : sert à fixer le seuil min_score."
+ }
 ]

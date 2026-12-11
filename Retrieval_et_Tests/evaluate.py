@@ -1,4 +1,17 @@
+"""
+Évaluation du retrieval : compare plusieurs valeurs de K sur un jeu de questions.
 
+    python evaluate.py --test-set test_set.json --ks 1 3 5 10 --out report
+
+Métriques (par K) :
+    Hit@K   : % de questions dont AU MOINS une source attendue est dans le top-K
+    Recall@K: part moyenne des sources attendues retrouvées dans le top-K
+    MRR     : 1 / rang de la première bonne source (moyenne)
+    Precision@K : part moyenne de chunks pertinents parmi les K retournés
+
+Une source attendue = {"source_file": ..., "article_number": ..., "text_contains": ...} (champs optionnels).
+Un chunk est pertinent si ses métadonnées correspondent à l'une des sources attendues.
+"""
 from __future__ import annotations
 
 import argparse
@@ -8,11 +21,20 @@ from pathlib import Path
 from retriever import Retriever, RetrievalConfig, METADATA_KEYS
 
 
-def is_match(meta: dict, expected: dict) -> bool:
-    """Tous les champs présents dans `expected` doivent correspondre (insensible à la casse)."""
+def is_match(hit, expected: dict) -> bool:
+    """Un chunk correspond à une source attendue si TOUS les champs de `expected` correspondent.
+
+    Champs possibles : n'importe quelle métadonnée (source_file, article_number, ...)
+    et "text_contains" (extrait qui doit figurer dans le texte du chunk). Ce dernier sert
+    à départager les articles dont le numéro existe dans plusieurs lois d'un même fichier.
+    """
     for key, val in expected.items():
+        if key == "text_contains":
+            if val not in hit.text:
+                return False
+            continue
         mk = METADATA_KEYS.get(key, key)
-        got = meta.get(mk, meta.get(key))
+        got = hit.metadata.get(mk, hit.metadata.get(key))
         if got is None or str(got).strip().lower() != str(val).strip().lower():
             return False
     return True
@@ -27,9 +49,9 @@ def evaluate(retriever: Retriever, test_set: list[dict], ks: list[int]):
         # rang (1-based) de chaque source attendue, None si absente
         found_rank = []
         for exp in expected:
-            rk = next((h.rank for h in hits if is_match(h.metadata, exp)), None)
+            rk = next((h.rank for h in hits if is_match(h, exp)), None)
             found_rank.append(rk)
-        rel_flags = [any(is_match(h.metadata, e) for e in expected) for h in hits]
+        rel_flags = [any(is_match(h, e) for e in expected) for h in hits]
         rows.append({"id": item.get("id"), "question": item["question"], "expected": expected,
                      "found_rank": found_rank, "rel_flags": rel_flags, "hits": hits,
                      "category": item.get("category", "")})
