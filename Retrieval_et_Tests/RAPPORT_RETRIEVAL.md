@@ -1,6 +1,4 @@
-# Rapport de test du retrieval – Groupe 3
-
-Chatbot RAG juridique (droit du travail et sécurité sociale, corpus en arabe)
+# Rapport de test du retrieval 
 
 ## 1. Configuration testée
 
